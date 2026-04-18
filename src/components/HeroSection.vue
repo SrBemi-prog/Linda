@@ -325,9 +325,3 @@ h1{display:flex;flex-direction:column;gap:2px;margin-bottom:16px}
 @keyframes wave-a { 0%,100%{transform:rotate(0deg)} 25%{transform:rotate(25deg)} 75%{transform:rotate(-12deg)} }
 @media(max-width:640px){.hero{padding:60px 24px}.stat{padding:0 14px}}
 </style>
-
-
-//jkhuihjkkhjkjhkjhhjkhjk
-
-
-<iframe src="" frameborder="0"></iframe>
